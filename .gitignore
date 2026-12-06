@@ -1,0 +1,15 @@
+# Konfigurimet private
+.env
+.env.*
+!.env.example
+
+# Sistemet lokale
+.DS_Store
+Thumbs.db
+
+# Postman
+.postman/
+
+# Backup files
+*.bak
+*.log
